@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1",
+    "nama": "Pendidikan Agama Islam",
+    "id_guru": "1"
+  },
+  {
+    "id": "2",
+    "nama": "Bahasa Arab",
+    "id_guru": "2"
+  },
+  {
+    "id": "3",
+    "nama": "Matematika",
+    "id_guru": "3"
+  },
+  {
+    "id": "4",
+    "nama": "Bahasa Indonesia",
+    "id_guru": "4"
+  },
+  {
+    "id": "5",
+    "nama": "Ilmu Pengetahuan Alam",
+    "id_guru": "5"
+  },
+  {
+    "id": "6",
+    "nama": "Ilmu Pengetahuan Sosial",
+    "id_guru": "6"
+  },
+  {
+    "id": "7",
+    "nama": "Pendidikan Kewarganegaraan",
+    "id_guru": "7"
+  },
+  {
+    "id": "8",
+    "nama": "Bahasa Inggris",
+    "id_guru": "8"
+  },
+  {
+    "id": "9",
+    "nama": "Seni Budaya",
+    "id_guru": "9"
+  },
+  {
+    "id": "10",
+    "nama": "Pendidikan Jasmani",
+    "id_guru": "10"
+  }
+]

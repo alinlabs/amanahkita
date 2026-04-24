@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mts-salafiyah-amanah.web.app/sitemap.xml

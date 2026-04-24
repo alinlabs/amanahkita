@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1",
+    "nama": "7A",
+    "tingkat": 7
+  },
+  {
+    "id": "2",
+    "nama": "7B",
+    "tingkat": 7
+  },
+  {
+    "id": "3",
+    "nama": "7C",
+    "tingkat": 7
+  },
+  {
+    "id": "4",
+    "nama": "8A",
+    "tingkat": 8
+  },
+  {
+    "id": "5",
+    "nama": "8B",
+    "tingkat": 8
+  },
+  {
+    "id": "6",
+    "nama": "8C",
+    "tingkat": 8
+  },
+  {
+    "id": "7",
+    "nama": "9A",
+    "tingkat": 9
+  },
+  {
+    "id": "8",
+    "nama": "9B",
+    "tingkat": 9
+  },
+  {
+    "id": "9",
+    "nama": "9C",
+    "tingkat": 9
+  }
+]

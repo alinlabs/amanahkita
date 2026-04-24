@@ -1,0 +1,2432 @@
+[
+  {
+    "id": "1",
+    "id_jadwal": "1",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-13T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "2",
+    "id_jadwal": "2",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-13T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "3",
+    "id_jadwal": "3",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-13T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "4",
+    "id_jadwal": "16",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-13T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "5",
+    "id_jadwal": "17",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-13T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "6",
+    "id_jadwal": "18",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-13T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "7",
+    "id_jadwal": "31",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-13T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "8",
+    "id_jadwal": "32",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-13T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "9",
+    "id_jadwal": "33",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-13T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "10",
+    "id_jadwal": "46",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-13T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "11",
+    "id_jadwal": "47",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-13T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "12",
+    "id_jadwal": "48",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-13T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "13",
+    "id_jadwal": "61",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-13T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "14",
+    "id_jadwal": "62",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-13T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "15",
+    "id_jadwal": "63",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-13T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "16",
+    "id_jadwal": "76",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-13T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "17",
+    "id_jadwal": "77",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-13T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "18",
+    "id_jadwal": "78",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-13T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "19",
+    "id_jadwal": "91",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-13T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "20",
+    "id_jadwal": "92",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-13T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "21",
+    "id_jadwal": "93",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-13T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "22",
+    "id_jadwal": "106",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-13T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "23",
+    "id_jadwal": "107",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-13T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "24",
+    "id_jadwal": "108",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-13T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "25",
+    "id_jadwal": "121",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-13T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "26",
+    "id_jadwal": "122",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-13T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "27",
+    "id_jadwal": "123",
+    "tanggal": "2026-04-13",
+    "waktu_dibuka": "2026-04-13T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-13T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "28",
+    "id_jadwal": "4",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-14T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "29",
+    "id_jadwal": "5",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-14T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "30",
+    "id_jadwal": "6",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-14T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "31",
+    "id_jadwal": "19",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-14T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "32",
+    "id_jadwal": "20",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-14T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "33",
+    "id_jadwal": "21",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-14T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "34",
+    "id_jadwal": "34",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-14T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "35",
+    "id_jadwal": "35",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-14T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "36",
+    "id_jadwal": "36",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-14T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "37",
+    "id_jadwal": "49",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-14T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "38",
+    "id_jadwal": "50",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-14T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "39",
+    "id_jadwal": "51",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-14T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "40",
+    "id_jadwal": "64",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-14T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "41",
+    "id_jadwal": "65",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-14T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "42",
+    "id_jadwal": "66",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-14T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "43",
+    "id_jadwal": "79",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-14T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "44",
+    "id_jadwal": "80",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-14T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "45",
+    "id_jadwal": "81",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-14T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "46",
+    "id_jadwal": "94",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-14T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "47",
+    "id_jadwal": "95",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-14T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "48",
+    "id_jadwal": "96",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-14T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "49",
+    "id_jadwal": "109",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-14T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "50",
+    "id_jadwal": "110",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-14T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "51",
+    "id_jadwal": "111",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-14T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "52",
+    "id_jadwal": "124",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-14T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "53",
+    "id_jadwal": "125",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-14T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "54",
+    "id_jadwal": "126",
+    "tanggal": "2026-04-14",
+    "waktu_dibuka": "2026-04-14T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-14T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "55",
+    "id_jadwal": "7",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-15T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "56",
+    "id_jadwal": "8",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-15T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "57",
+    "id_jadwal": "9",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-15T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "58",
+    "id_jadwal": "22",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-15T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "59",
+    "id_jadwal": "23",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-15T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "60",
+    "id_jadwal": "24",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-15T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "61",
+    "id_jadwal": "37",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-15T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "62",
+    "id_jadwal": "38",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-15T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "63",
+    "id_jadwal": "39",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-15T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "64",
+    "id_jadwal": "52",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-15T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "65",
+    "id_jadwal": "53",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-15T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "66",
+    "id_jadwal": "54",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-15T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "67",
+    "id_jadwal": "67",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-15T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "68",
+    "id_jadwal": "68",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-15T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "69",
+    "id_jadwal": "69",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-15T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "70",
+    "id_jadwal": "82",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-15T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "71",
+    "id_jadwal": "83",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-15T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "72",
+    "id_jadwal": "84",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-15T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "73",
+    "id_jadwal": "97",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-15T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "74",
+    "id_jadwal": "98",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-15T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "75",
+    "id_jadwal": "99",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-15T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "76",
+    "id_jadwal": "112",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-15T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "77",
+    "id_jadwal": "113",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-15T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "78",
+    "id_jadwal": "114",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-15T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "79",
+    "id_jadwal": "127",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-15T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "80",
+    "id_jadwal": "128",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-15T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "81",
+    "id_jadwal": "129",
+    "tanggal": "2026-04-15",
+    "waktu_dibuka": "2026-04-15T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-15T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "82",
+    "id_jadwal": "10",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-16T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "83",
+    "id_jadwal": "11",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-16T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "84",
+    "id_jadwal": "12",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-16T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "85",
+    "id_jadwal": "25",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-16T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "86",
+    "id_jadwal": "26",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-16T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "87",
+    "id_jadwal": "27",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-16T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "88",
+    "id_jadwal": "40",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-16T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "89",
+    "id_jadwal": "41",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-16T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "90",
+    "id_jadwal": "42",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-16T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "91",
+    "id_jadwal": "55",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-16T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "92",
+    "id_jadwal": "56",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-16T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "93",
+    "id_jadwal": "57",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-16T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "94",
+    "id_jadwal": "70",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-16T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "95",
+    "id_jadwal": "71",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-16T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "96",
+    "id_jadwal": "72",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-16T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "97",
+    "id_jadwal": "85",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-16T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "98",
+    "id_jadwal": "86",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-16T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "99",
+    "id_jadwal": "87",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-16T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "100",
+    "id_jadwal": "100",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-16T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "101",
+    "id_jadwal": "101",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-16T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "102",
+    "id_jadwal": "102",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-16T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "103",
+    "id_jadwal": "115",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-16T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "104",
+    "id_jadwal": "116",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-16T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "105",
+    "id_jadwal": "117",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-16T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "106",
+    "id_jadwal": "130",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-16T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "107",
+    "id_jadwal": "131",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-16T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "108",
+    "id_jadwal": "132",
+    "tanggal": "2026-04-16",
+    "waktu_dibuka": "2026-04-16T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-16T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "109",
+    "id_jadwal": "13",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-17T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "110",
+    "id_jadwal": "14",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-17T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "111",
+    "id_jadwal": "15",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-17T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "112",
+    "id_jadwal": "28",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-17T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "113",
+    "id_jadwal": "29",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-17T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "114",
+    "id_jadwal": "30",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-17T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "115",
+    "id_jadwal": "43",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-17T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "116",
+    "id_jadwal": "44",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-17T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "117",
+    "id_jadwal": "45",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-17T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "118",
+    "id_jadwal": "58",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-17T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "119",
+    "id_jadwal": "59",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-17T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "120",
+    "id_jadwal": "60",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-17T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "121",
+    "id_jadwal": "73",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-17T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "122",
+    "id_jadwal": "74",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-17T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "123",
+    "id_jadwal": "75",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-17T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "124",
+    "id_jadwal": "88",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-17T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "125",
+    "id_jadwal": "89",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-17T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "126",
+    "id_jadwal": "90",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-17T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "127",
+    "id_jadwal": "103",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-17T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "128",
+    "id_jadwal": "104",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-17T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "129",
+    "id_jadwal": "105",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-17T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "130",
+    "id_jadwal": "118",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-17T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "131",
+    "id_jadwal": "119",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-17T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "132",
+    "id_jadwal": "120",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-17T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "133",
+    "id_jadwal": "133",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-17T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "134",
+    "id_jadwal": "134",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-17T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "135",
+    "id_jadwal": "135",
+    "tanggal": "2026-04-17",
+    "waktu_dibuka": "2026-04-17T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-17T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "136",
+    "id_jadwal": "1",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-20T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "137",
+    "id_jadwal": "2",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-20T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "138",
+    "id_jadwal": "3",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-20T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "139",
+    "id_jadwal": "16",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-20T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "140",
+    "id_jadwal": "17",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-20T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "141",
+    "id_jadwal": "18",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-20T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "142",
+    "id_jadwal": "31",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-20T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "143",
+    "id_jadwal": "32",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-20T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "144",
+    "id_jadwal": "33",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-20T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "145",
+    "id_jadwal": "46",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-20T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "146",
+    "id_jadwal": "47",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-20T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "147",
+    "id_jadwal": "48",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-20T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "148",
+    "id_jadwal": "61",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-20T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "149",
+    "id_jadwal": "62",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-20T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "150",
+    "id_jadwal": "63",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-20T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "151",
+    "id_jadwal": "76",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-20T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "152",
+    "id_jadwal": "77",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-20T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "153",
+    "id_jadwal": "78",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-20T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "154",
+    "id_jadwal": "91",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-20T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "155",
+    "id_jadwal": "92",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-20T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "156",
+    "id_jadwal": "93",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-20T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "157",
+    "id_jadwal": "106",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-20T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "158",
+    "id_jadwal": "107",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-20T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "159",
+    "id_jadwal": "108",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-20T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "160",
+    "id_jadwal": "121",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-20T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "161",
+    "id_jadwal": "122",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-20T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "162",
+    "id_jadwal": "123",
+    "tanggal": "2026-04-20",
+    "waktu_dibuka": "2026-04-20T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-20T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "163",
+    "id_jadwal": "4",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-21T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "164",
+    "id_jadwal": "5",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-21T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "165",
+    "id_jadwal": "6",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-21T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "166",
+    "id_jadwal": "19",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-21T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "167",
+    "id_jadwal": "20",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-21T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "168",
+    "id_jadwal": "21",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-21T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "169",
+    "id_jadwal": "34",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-21T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "170",
+    "id_jadwal": "35",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-21T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "171",
+    "id_jadwal": "36",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-21T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "172",
+    "id_jadwal": "49",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-21T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "173",
+    "id_jadwal": "50",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-21T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "174",
+    "id_jadwal": "51",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-21T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "175",
+    "id_jadwal": "64",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-21T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "176",
+    "id_jadwal": "65",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-21T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "177",
+    "id_jadwal": "66",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-21T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "178",
+    "id_jadwal": "79",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-21T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "179",
+    "id_jadwal": "80",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-21T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "180",
+    "id_jadwal": "81",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-21T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "181",
+    "id_jadwal": "94",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-21T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "182",
+    "id_jadwal": "95",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-21T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "183",
+    "id_jadwal": "96",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-21T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "184",
+    "id_jadwal": "109",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-21T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "185",
+    "id_jadwal": "110",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-21T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "186",
+    "id_jadwal": "111",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-21T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "187",
+    "id_jadwal": "124",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-21T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "188",
+    "id_jadwal": "125",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-21T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "189",
+    "id_jadwal": "126",
+    "tanggal": "2026-04-21",
+    "waktu_dibuka": "2026-04-21T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-21T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "190",
+    "id_jadwal": "7",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-22T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "191",
+    "id_jadwal": "8",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-22T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "192",
+    "id_jadwal": "9",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-22T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "193",
+    "id_jadwal": "22",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-22T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "194",
+    "id_jadwal": "23",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-22T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "195",
+    "id_jadwal": "24",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-22T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "196",
+    "id_jadwal": "37",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-22T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "197",
+    "id_jadwal": "38",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-22T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "198",
+    "id_jadwal": "39",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-22T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "199",
+    "id_jadwal": "52",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-22T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "200",
+    "id_jadwal": "53",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-22T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "201",
+    "id_jadwal": "54",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-22T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "202",
+    "id_jadwal": "67",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-22T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "203",
+    "id_jadwal": "68",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-22T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "204",
+    "id_jadwal": "69",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-22T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "205",
+    "id_jadwal": "82",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-22T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "206",
+    "id_jadwal": "83",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-22T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "207",
+    "id_jadwal": "84",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-22T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "208",
+    "id_jadwal": "97",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-22T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "209",
+    "id_jadwal": "98",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-22T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "210",
+    "id_jadwal": "99",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-22T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "211",
+    "id_jadwal": "112",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-22T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "212",
+    "id_jadwal": "113",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-22T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "213",
+    "id_jadwal": "114",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-22T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "214",
+    "id_jadwal": "127",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-22T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "215",
+    "id_jadwal": "128",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-22T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "216",
+    "id_jadwal": "129",
+    "tanggal": "2026-04-22",
+    "waktu_dibuka": "2026-04-22T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-22T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "217",
+    "id_jadwal": "10",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-23T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "218",
+    "id_jadwal": "11",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-23T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "219",
+    "id_jadwal": "12",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-23T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "220",
+    "id_jadwal": "25",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-23T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "221",
+    "id_jadwal": "26",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-23T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "222",
+    "id_jadwal": "27",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-23T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "223",
+    "id_jadwal": "40",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-23T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "224",
+    "id_jadwal": "41",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-23T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "225",
+    "id_jadwal": "42",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-23T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "226",
+    "id_jadwal": "55",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-23T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "227",
+    "id_jadwal": "56",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-23T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "228",
+    "id_jadwal": "57",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-23T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "229",
+    "id_jadwal": "70",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-23T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "230",
+    "id_jadwal": "71",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-23T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "231",
+    "id_jadwal": "72",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-23T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "232",
+    "id_jadwal": "85",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-23T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "233",
+    "id_jadwal": "86",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-23T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "234",
+    "id_jadwal": "87",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-23T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "235",
+    "id_jadwal": "100",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-23T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "236",
+    "id_jadwal": "101",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-23T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "237",
+    "id_jadwal": "102",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-23T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "238",
+    "id_jadwal": "115",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-23T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "239",
+    "id_jadwal": "116",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-23T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "240",
+    "id_jadwal": "117",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-23T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "241",
+    "id_jadwal": "130",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-23T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "242",
+    "id_jadwal": "131",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-23T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "243",
+    "id_jadwal": "132",
+    "tanggal": "2026-04-23",
+    "waktu_dibuka": "2026-04-23T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-23T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "244",
+    "id_jadwal": "13",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-24T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "245",
+    "id_jadwal": "14",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-24T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "246",
+    "id_jadwal": "15",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-24T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "247",
+    "id_jadwal": "28",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-24T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "248",
+    "id_jadwal": "29",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-24T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "249",
+    "id_jadwal": "30",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-24T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "250",
+    "id_jadwal": "43",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-24T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "251",
+    "id_jadwal": "44",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-24T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "252",
+    "id_jadwal": "45",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-24T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "253",
+    "id_jadwal": "58",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-24T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "254",
+    "id_jadwal": "59",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-24T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "255",
+    "id_jadwal": "60",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-24T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "256",
+    "id_jadwal": "73",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-24T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "257",
+    "id_jadwal": "74",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-24T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "258",
+    "id_jadwal": "75",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-24T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "259",
+    "id_jadwal": "88",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-24T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "260",
+    "id_jadwal": "89",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-24T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "261",
+    "id_jadwal": "90",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-24T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "262",
+    "id_jadwal": "103",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-24T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "263",
+    "id_jadwal": "104",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-24T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "264",
+    "id_jadwal": "105",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-24T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "265",
+    "id_jadwal": "118",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-24T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "266",
+    "id_jadwal": "119",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-24T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "267",
+    "id_jadwal": "120",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-24T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "268",
+    "id_jadwal": "133",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T07:30:00.820Z",
+    "waktu_ditutup": "2026-04-24T09:00:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "269",
+    "id_jadwal": "134",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T09:15:00.820Z",
+    "waktu_ditutup": "2026-04-24T10:45:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  },
+  {
+    "id": "270",
+    "id_jadwal": "135",
+    "tanggal": "2026-04-24",
+    "waktu_dibuka": "2026-04-24T11:00:00.820Z",
+    "waktu_ditutup": "2026-04-24T12:30:00.820Z",
+    "is_pengganti": false,
+    "catatan_pengganti": ""
+  }
+]

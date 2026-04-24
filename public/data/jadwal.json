@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "1",
+    "id_kelas": "1",
+    "id_mapel": "9",
+    "hari": 1,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "2",
+    "id_kelas": "1",
+    "id_mapel": "9",
+    "hari": 1,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "3",
+    "id_kelas": "1",
+    "id_mapel": "7",
+    "hari": 1,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "4",
+    "id_kelas": "1",
+    "id_mapel": "1",
+    "hari": 2,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "5",
+    "id_kelas": "1",
+    "id_mapel": "1",
+    "hari": 2,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "6",
+    "id_kelas": "1",
+    "id_mapel": "5",
+    "hari": 2,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "7",
+    "id_kelas": "1",
+    "id_mapel": "3",
+    "hari": 3,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "8",
+    "id_kelas": "1",
+    "id_mapel": "7",
+    "hari": 3,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "9",
+    "id_kelas": "1",
+    "id_mapel": "3",
+    "hari": 3,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "10",
+    "id_kelas": "1",
+    "id_mapel": "6",
+    "hari": 4,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "11",
+    "id_kelas": "1",
+    "id_mapel": "1",
+    "hari": 4,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "12",
+    "id_kelas": "1",
+    "id_mapel": "4",
+    "hari": 4,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "13",
+    "id_kelas": "1",
+    "id_mapel": "1",
+    "hari": 5,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "14",
+    "id_kelas": "1",
+    "id_mapel": "6",
+    "hari": 5,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "15",
+    "id_kelas": "1",
+    "id_mapel": "5",
+    "hari": 5,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "16",
+    "id_kelas": "2",
+    "id_mapel": "7",
+    "hari": 1,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "17",
+    "id_kelas": "2",
+    "id_mapel": "3",
+    "hari": 1,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "18",
+    "id_kelas": "2",
+    "id_mapel": "5",
+    "hari": 1,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "19",
+    "id_kelas": "2",
+    "id_mapel": "1",
+    "hari": 2,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "20",
+    "id_kelas": "2",
+    "id_mapel": "7",
+    "hari": 2,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "21",
+    "id_kelas": "2",
+    "id_mapel": "8",
+    "hari": 2,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "22",
+    "id_kelas": "2",
+    "id_mapel": "7",
+    "hari": 3,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "23",
+    "id_kelas": "2",
+    "id_mapel": "4",
+    "hari": 3,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "24",
+    "id_kelas": "2",
+    "id_mapel": "4",
+    "hari": 3,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "25",
+    "id_kelas": "2",
+    "id_mapel": "4",
+    "hari": 4,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "26",
+    "id_kelas": "2",
+    "id_mapel": "6",
+    "hari": 4,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "27",
+    "id_kelas": "2",
+    "id_mapel": "5",
+    "hari": 4,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "28",
+    "id_kelas": "2",
+    "id_mapel": "4",
+    "hari": 5,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "29",
+    "id_kelas": "2",
+    "id_mapel": "1",
+    "hari": 5,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "30",
+    "id_kelas": "2",
+    "id_mapel": "7",
+    "hari": 5,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "31",
+    "id_kelas": "3",
+    "id_mapel": "6",
+    "hari": 1,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "32",
+    "id_kelas": "3",
+    "id_mapel": "6",
+    "hari": 1,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "33",
+    "id_kelas": "3",
+    "id_mapel": "9",
+    "hari": 1,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "34",
+    "id_kelas": "3",
+    "id_mapel": "8",
+    "hari": 2,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "35",
+    "id_kelas": "3",
+    "id_mapel": "10",
+    "hari": 2,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "36",
+    "id_kelas": "3",
+    "id_mapel": "10",
+    "hari": 2,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "37",
+    "id_kelas": "3",
+    "id_mapel": "9",
+    "hari": 3,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "38",
+    "id_kelas": "3",
+    "id_mapel": "4",
+    "hari": 3,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "39",
+    "id_kelas": "3",
+    "id_mapel": "2",
+    "hari": 3,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "40",
+    "id_kelas": "3",
+    "id_mapel": "4",
+    "hari": 4,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "41",
+    "id_kelas": "3",
+    "id_mapel": "9",
+    "hari": 4,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "42",
+    "id_kelas": "3",
+    "id_mapel": "6",
+    "hari": 4,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "43",
+    "id_kelas": "3",
+    "id_mapel": "6",
+    "hari": 5,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "44",
+    "id_kelas": "3",
+    "id_mapel": "9",
+    "hari": 5,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "45",
+    "id_kelas": "3",
+    "id_mapel": "7",
+    "hari": 5,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "46",
+    "id_kelas": "4",
+    "id_mapel": "8",
+    "hari": 1,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "47",
+    "id_kelas": "4",
+    "id_mapel": "10",
+    "hari": 1,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "48",
+    "id_kelas": "4",
+    "id_mapel": "7",
+    "hari": 1,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "49",
+    "id_kelas": "4",
+    "id_mapel": "10",
+    "hari": 2,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "50",
+    "id_kelas": "4",
+    "id_mapel": "9",
+    "hari": 2,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "51",
+    "id_kelas": "4",
+    "id_mapel": "1",
+    "hari": 2,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "52",
+    "id_kelas": "4",
+    "id_mapel": "5",
+    "hari": 3,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "53",
+    "id_kelas": "4",
+    "id_mapel": "4",
+    "hari": 3,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "54",
+    "id_kelas": "4",
+    "id_mapel": "7",
+    "hari": 3,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "55",
+    "id_kelas": "4",
+    "id_mapel": "7",
+    "hari": 4,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "56",
+    "id_kelas": "4",
+    "id_mapel": "6",
+    "hari": 4,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "57",
+    "id_kelas": "4",
+    "id_mapel": "7",
+    "hari": 4,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "58",
+    "id_kelas": "4",
+    "id_mapel": "4",
+    "hari": 5,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "59",
+    "id_kelas": "4",
+    "id_mapel": "7",
+    "hari": 5,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "60",
+    "id_kelas": "4",
+    "id_mapel": "4",
+    "hari": 5,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "61",
+    "id_kelas": "5",
+    "id_mapel": "8",
+    "hari": 1,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "62",
+    "id_kelas": "5",
+    "id_mapel": "6",
+    "hari": 1,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "63",
+    "id_kelas": "5",
+    "id_mapel": "1",
+    "hari": 1,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "64",
+    "id_kelas": "5",
+    "id_mapel": "9",
+    "hari": 2,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "65",
+    "id_kelas": "5",
+    "id_mapel": "8",
+    "hari": 2,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "66",
+    "id_kelas": "5",
+    "id_mapel": "8",
+    "hari": 2,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "67",
+    "id_kelas": "5",
+    "id_mapel": "2",
+    "hari": 3,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "68",
+    "id_kelas": "5",
+    "id_mapel": "6",
+    "hari": 3,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "69",
+    "id_kelas": "5",
+    "id_mapel": "10",
+    "hari": 3,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "70",
+    "id_kelas": "5",
+    "id_mapel": "6",
+    "hari": 4,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "71",
+    "id_kelas": "5",
+    "id_mapel": "8",
+    "hari": 4,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "72",
+    "id_kelas": "5",
+    "id_mapel": "6",
+    "hari": 4,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "73",
+    "id_kelas": "5",
+    "id_mapel": "9",
+    "hari": 5,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "74",
+    "id_kelas": "5",
+    "id_mapel": "8",
+    "hari": 5,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "75",
+    "id_kelas": "5",
+    "id_mapel": "5",
+    "hari": 5,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "76",
+    "id_kelas": "6",
+    "id_mapel": "9",
+    "hari": 1,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "77",
+    "id_kelas": "6",
+    "id_mapel": "2",
+    "hari": 1,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "78",
+    "id_kelas": "6",
+    "id_mapel": "3",
+    "hari": 1,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "79",
+    "id_kelas": "6",
+    "id_mapel": "3",
+    "hari": 2,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "80",
+    "id_kelas": "6",
+    "id_mapel": "8",
+    "hari": 2,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "81",
+    "id_kelas": "6",
+    "id_mapel": "7",
+    "hari": 2,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "82",
+    "id_kelas": "6",
+    "id_mapel": "9",
+    "hari": 3,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "83",
+    "id_kelas": "6",
+    "id_mapel": "3",
+    "hari": 3,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "84",
+    "id_kelas": "6",
+    "id_mapel": "7",
+    "hari": 3,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "85",
+    "id_kelas": "6",
+    "id_mapel": "2",
+    "hari": 4,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "86",
+    "id_kelas": "6",
+    "id_mapel": "10",
+    "hari": 4,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "87",
+    "id_kelas": "6",
+    "id_mapel": "6",
+    "hari": 4,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "88",
+    "id_kelas": "6",
+    "id_mapel": "8",
+    "hari": 5,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "89",
+    "id_kelas": "6",
+    "id_mapel": "10",
+    "hari": 5,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "90",
+    "id_kelas": "6",
+    "id_mapel": "8",
+    "hari": 5,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "91",
+    "id_kelas": "7",
+    "id_mapel": "2",
+    "hari": 1,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "92",
+    "id_kelas": "7",
+    "id_mapel": "6",
+    "hari": 1,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "93",
+    "id_kelas": "7",
+    "id_mapel": "9",
+    "hari": 1,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "94",
+    "id_kelas": "7",
+    "id_mapel": "3",
+    "hari": 2,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "95",
+    "id_kelas": "7",
+    "id_mapel": "8",
+    "hari": 2,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "96",
+    "id_kelas": "7",
+    "id_mapel": "3",
+    "hari": 2,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "97",
+    "id_kelas": "7",
+    "id_mapel": "4",
+    "hari": 3,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "98",
+    "id_kelas": "7",
+    "id_mapel": "8",
+    "hari": 3,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "99",
+    "id_kelas": "7",
+    "id_mapel": "9",
+    "hari": 3,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "100",
+    "id_kelas": "7",
+    "id_mapel": "1",
+    "hari": 4,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "101",
+    "id_kelas": "7",
+    "id_mapel": "5",
+    "hari": 4,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "102",
+    "id_kelas": "7",
+    "id_mapel": "7",
+    "hari": 4,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "103",
+    "id_kelas": "7",
+    "id_mapel": "7",
+    "hari": 5,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "104",
+    "id_kelas": "7",
+    "id_mapel": "2",
+    "hari": 5,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "105",
+    "id_kelas": "7",
+    "id_mapel": "9",
+    "hari": 5,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "106",
+    "id_kelas": "8",
+    "id_mapel": "9",
+    "hari": 1,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "107",
+    "id_kelas": "8",
+    "id_mapel": "6",
+    "hari": 1,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "108",
+    "id_kelas": "8",
+    "id_mapel": "1",
+    "hari": 1,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "109",
+    "id_kelas": "8",
+    "id_mapel": "8",
+    "hari": 2,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "110",
+    "id_kelas": "8",
+    "id_mapel": "4",
+    "hari": 2,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "111",
+    "id_kelas": "8",
+    "id_mapel": "7",
+    "hari": 2,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "112",
+    "id_kelas": "8",
+    "id_mapel": "4",
+    "hari": 3,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "113",
+    "id_kelas": "8",
+    "id_mapel": "6",
+    "hari": 3,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "114",
+    "id_kelas": "8",
+    "id_mapel": "3",
+    "hari": 3,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "115",
+    "id_kelas": "8",
+    "id_mapel": "7",
+    "hari": 4,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "116",
+    "id_kelas": "8",
+    "id_mapel": "7",
+    "hari": 4,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "117",
+    "id_kelas": "8",
+    "id_mapel": "10",
+    "hari": 4,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "118",
+    "id_kelas": "8",
+    "id_mapel": "9",
+    "hari": 5,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "119",
+    "id_kelas": "8",
+    "id_mapel": "1",
+    "hari": 5,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "120",
+    "id_kelas": "8",
+    "id_mapel": "7",
+    "hari": 5,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "121",
+    "id_kelas": "9",
+    "id_mapel": "2",
+    "hari": 1,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "122",
+    "id_kelas": "9",
+    "id_mapel": "3",
+    "hari": 1,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "123",
+    "id_kelas": "9",
+    "id_mapel": "3",
+    "hari": 1,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "124",
+    "id_kelas": "9",
+    "id_mapel": "10",
+    "hari": 2,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "125",
+    "id_kelas": "9",
+    "id_mapel": "8",
+    "hari": 2,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "126",
+    "id_kelas": "9",
+    "id_mapel": "1",
+    "hari": 2,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "127",
+    "id_kelas": "9",
+    "id_mapel": "10",
+    "hari": 3,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "128",
+    "id_kelas": "9",
+    "id_mapel": "7",
+    "hari": 3,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "129",
+    "id_kelas": "9",
+    "id_mapel": "5",
+    "hari": 3,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "130",
+    "id_kelas": "9",
+    "id_mapel": "5",
+    "hari": 4,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "131",
+    "id_kelas": "9",
+    "id_mapel": "10",
+    "hari": 4,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "132",
+    "id_kelas": "9",
+    "id_mapel": "4",
+    "hari": 4,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  },
+  {
+    "id": "133",
+    "id_kelas": "9",
+    "id_mapel": "6",
+    "hari": 5,
+    "waktu_mulai": "07:30",
+    "waktu_selesai": "09:00"
+  },
+  {
+    "id": "134",
+    "id_kelas": "9",
+    "id_mapel": "5",
+    "hari": 5,
+    "waktu_mulai": "09:15",
+    "waktu_selesai": "10:45"
+  },
+  {
+    "id": "135",
+    "id_kelas": "9",
+    "id_mapel": "8",
+    "hari": 5,
+    "waktu_mulai": "11:00",
+    "waktu_selesai": "12:30"
+  }
+]

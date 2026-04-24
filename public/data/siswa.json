@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "1",
+    "nisn": "20260001",
+    "nama": "Bagus Purnama",
+    "id_kelas": "1"
+  },
+  {
+    "id": "2",
+    "nisn": "20260002",
+    "nama": "Faris Hidayat",
+    "id_kelas": "1"
+  },
+  {
+    "id": "3",
+    "nisn": "20260003",
+    "nama": "Deni Wijaya",
+    "id_kelas": "1"
+  },
+  {
+    "id": "4",
+    "nisn": "20260004",
+    "nama": "Joko Setiawan",
+    "id_kelas": "1"
+  },
+  {
+    "id": "5",
+    "nisn": "20260005",
+    "nama": "Yoga Kusuma",
+    "id_kelas": "1"
+  },
+  {
+    "id": "6",
+    "nisn": "20260006",
+    "nama": "Wahyu Nugraha",
+    "id_kelas": "1"
+  },
+  {
+    "id": "7",
+    "nisn": "20260007",
+    "nama": "Aditya Setiawan",
+    "id_kelas": "1"
+  },
+  {
+    "id": "8",
+    "nisn": "20260008",
+    "nama": "Umar Pratama",
+    "id_kelas": "1"
+  },
+  {
+    "id": "9",
+    "nisn": "20260009",
+    "nama": "Dian Sari",
+    "id_kelas": "1"
+  },
+  {
+    "id": "10",
+    "nisn": "20260010",
+    "nama": "Joko Mahendra",
+    "id_kelas": "1"
+  },
+  {
+    "id": "11",
+    "nisn": "20260011",
+    "nama": "Eka Purnama",
+    "id_kelas": "1"
+  },
+  {
+    "id": "12",
+    "nisn": "20260012",
+    "nama": "Cindy Sari",
+    "id_kelas": "1"
+  },
+  {
+    "id": "13",
+    "nisn": "20260013",
+    "nama": "Bayu Wulandari",
+    "id_kelas": "1"
+  },
+  {
+    "id": "14",
+    "nisn": "20260014",
+    "nama": "Almira Mahendra",
+    "id_kelas": "1"
+  },
+  {
+    "id": "15",
+    "nisn": "20260015",
+    "nama": "Indra Sari",
+    "id_kelas": "1"
+  },
+  {
+    "id": "16",
+    "nisn": "20260016",
+    "nama": "Fajar Saputra",
+    "id_kelas": "1"
+  },
+  {
+    "id": "17",
+    "nisn": "20260017",
+    "nama": "Bagus Mahendra",
+    "id_kelas": "1"
+  },
+  {
+    "id": "18",
+    "nisn": "20260018",
+    "nama": "Bayu Lestari",
+    "id_kelas": "1"
+  },
+  {
+    "id": "19",
+    "nisn": "20260019",
+    "nama": "Eka Wulandari",
+    "id_kelas": "1"
+  },
+  {
+    "id": "20",
+    "nisn": "20260020",
+    "nama": "Aditya Wulandari",
+    "id_kelas": "1"
+  },
+  {
+    "id": "21",
+    "nisn": "20260021",
+    "nama": "Yoga Sanjaya",
+    "id_kelas": "1"
+  },
+  {
+    "id": "22",
+    "nisn": "20260022",
+    "nama": "Eka Lestari",
+    "id_kelas": "1"
+  },
+  {
+    "id": "23",
+    "nisn": "20260023",
+    "nama": "Wahyu Mahendra",
+    "id_kelas": "1"
+  },
+  {
+    "id": "24",
+    "nisn": "20260024",
+    "nama": "Almira Saputra",
+    "id_kelas": "1"
+  },
+  {
+    "id": "25",
+    "nisn": "20260025",
+    "nama": "Faris Mahendra",
+    "id_kelas": "1"
+  },
+  {
+    "id": "26",
+    "nisn": "20260026",
+    "nama": "Gita Hidayat",
+    "id_kelas": "1"
+  },
+  {
+    "id": "27",
+    "nisn": "20260027",
+    "nama": "Elisa Kusuma",
+    "id_kelas": "1"
+  },
+  {
+    "id": "28",
+    "nisn": "20260028",
+    "nama": "Bayu Purnama",
+    "id_kelas": "1"
+  },
+  {
+    "id": "29",
+    "nisn": "20260029",
+    "nama": "Oscar Wulandari",
+    "id_kelas": "1"
+  },
+  {
+    "id": "30",
+    "nisn": "20260030",
+    "nama": "Elisa Kusuma",
+    "id_kelas": "1"
+  },
+  {
+    "id": "31",
+    "nisn": "20260031",
+    "nama": "Yoga Setiawan",
+    "id_kelas": "2"
+  },
+  {
+    "id": "32",
+    "nisn": "20260032",
+    "nama": "Lutfi Sanjaya",
+    "id_kelas": "2"
+  },
+  {
+    "id": "33",
+    "nisn": "20260033",
+    "nama": "Lutfi Sari",
+    "id_kelas": "2"
+  },
+  {
+    "id": "34",
+    "nisn": "20260034",
+    "nama": "Fajar Pratama",
+    "id_kelas": "2"
+  },
+  {
+    "id": "35",
+    "nisn": "20260035",
+    "nama": "Maya Mahendra",
+    "id_kelas": "2"
+  },
+  {
+    "id": "36",
+    "nisn": "20260036",
+    "nama": "Vina Saputra",
+    "id_kelas": "2"
+  },
+  {
+    "id": "37",
+    "nisn": "20260037",
+    "nama": "Tantri Sari",
+    "id_kelas": "2"
+  },
+  {
+    "id": "38",
+    "nisn": "20260038",
+    "nama": "Bayu Setiawan",
+    "id_kelas": "2"
+  },
+  {
+    "id": "39",
+    "nisn": "20260039",
+    "nama": "Tantri Sari",
+    "id_kelas": "2"
+  },
+  {
+    "id": "40",
+    "nisn": "20260040",
+    "nama": "Zulfikar Sanjaya",
+    "id_kelas": "2"
+  },
+  {
+    "id": "41",
+    "nisn": "20260041",
+    "nama": "Hadi Purnama",
+    "id_kelas": "2"
+  },
+  {
+    "id": "42",
+    "nisn": "20260042",
+    "nama": "Faris Purnama",
+    "id_kelas": "2"
+  },
+  {
+    "id": "43",
+    "nisn": "20260043",
+    "nama": "Kartika Kusuma",
+    "id_kelas": "2"
+  },
+  {
+    "id": "44",
+    "nisn": "20260044",
+    "nama": "Dian Sari",
+    "id_kelas": "2"
+  },
+  {
+    "id": "45",
+    "nisn": "20260045",
+    "nama": "Umar Wijaya",
+    "id_kelas": "2"
+  },
+  {
+    "id": "46",
+    "nisn": "20260046",
+    "nama": "Wahyu Wulandari",
+    "id_kelas": "2"
+  },
+  {
+    "id": "47",
+    "nisn": "20260047",
+    "nama": "Vina Hidayat",
+    "id_kelas": "2"
+  },
+  {
+    "id": "48",
+    "nisn": "20260048",
+    "nama": "Zulfikar Kurniawan",
+    "id_kelas": "2"
+  },
+  {
+    "id": "49",
+    "nisn": "20260049",
+    "nama": "Vina Saputra",
+    "id_kelas": "2"
+  },
+  {
+    "id": "50",
+    "nisn": "20260050",
+    "nama": "Indra Sanjaya",
+    "id_kelas": "2"
+  },
+  {
+    "id": "51",
+    "nisn": "20260051",
+    "nama": "Almira Nugraha",
+    "id_kelas": "2"
+  },
+  {
+    "id": "52",
+    "nisn": "20260052",
+    "nama": "Aditya Mahendra",
+    "id_kelas": "2"
+  },
+  {
+    "id": "53",
+    "nisn": "20260053",
+    "nama": "Eka Kurniawan",
+    "id_kelas": "2"
+  },
+  {
+    "id": "54",
+    "nisn": "20260054",
+    "nama": "Umar Kusuma",
+    "id_kelas": "2"
+  },
+  {
+    "id": "55",
+    "nisn": "20260055",
+    "nama": "Maya Hidayat",
+    "id_kelas": "2"
+  },
+  {
+    "id": "56",
+    "nisn": "20260056",
+    "nama": "Fajar Wijaya",
+    "id_kelas": "2"
+  },
+  {
+    "id": "57",
+    "nisn": "20260057",
+    "nama": "Bagus Wulandari",
+    "id_kelas": "2"
+  },
+  {
+    "id": "58",
+    "nisn": "20260058",
+    "nama": "Wahyu Hidayat",
+    "id_kelas": "2"
+  },
+  {
+    "id": "59",
+    "nisn": "20260059",
+    "nama": "Wahyu Wijaya",
+    "id_kelas": "2"
+  },
+  {
+    "id": "60",
+    "nisn": "20260060",
+    "nama": "Umar Purnama",
+    "id_kelas": "2"
+  },
+  {
+    "id": "61",
+    "nisn": "20260061",
+    "nama": "Hadi Lestari",
+    "id_kelas": "3"
+  },
+  {
+    "id": "62",
+    "nisn": "20260062",
+    "nama": "Bagus Lestari",
+    "id_kelas": "3"
+  },
+  {
+    "id": "63",
+    "nisn": "20260063",
+    "nama": "Oscar Mahendra",
+    "id_kelas": "3"
+  },
+  {
+    "id": "64",
+    "nisn": "20260064",
+    "nama": "Faris Hidayat",
+    "id_kelas": "3"
+  },
+  {
+    "id": "65",
+    "nisn": "20260065",
+    "nama": "Joko Wulandari",
+    "id_kelas": "3"
+  },
+  {
+    "id": "66",
+    "nisn": "20260066",
+    "nama": "Cindy Pratama",
+    "id_kelas": "3"
+  },
+  {
+    "id": "67",
+    "nisn": "20260067",
+    "nama": "Oscar Sanjaya",
+    "id_kelas": "3"
+  },
+  {
+    "id": "68",
+    "nisn": "20260068",
+    "nama": "Deni Sari",
+    "id_kelas": "3"
+  },
+  {
+    "id": "69",
+    "nisn": "20260069",
+    "nama": "Gita Mahendra",
+    "id_kelas": "3"
+  },
+  {
+    "id": "70",
+    "nisn": "20260070",
+    "nama": "Wahyu Kurniawan",
+    "id_kelas": "3"
+  },
+  {
+    "id": "71",
+    "nisn": "20260071",
+    "nama": "Aditya Wijaya",
+    "id_kelas": "3"
+  },
+  {
+    "id": "72",
+    "nisn": "20260072",
+    "nama": "Faris Purnama",
+    "id_kelas": "3"
+  },
+  {
+    "id": "73",
+    "nisn": "20260073",
+    "nama": "Deni Sanjaya",
+    "id_kelas": "3"
+  },
+  {
+    "id": "74",
+    "nisn": "20260074",
+    "nama": "Wahyu Saputra",
+    "id_kelas": "3"
+  },
+  {
+    "id": "75",
+    "nisn": "20260075",
+    "nama": "Citra Saputra",
+    "id_kelas": "3"
+  },
+  {
+    "id": "76",
+    "nisn": "20260076",
+    "nama": "Gita Wulandari",
+    "id_kelas": "3"
+  },
+  {
+    "id": "77",
+    "nisn": "20260077",
+    "nama": "Dian Sanjaya",
+    "id_kelas": "3"
+  },
+  {
+    "id": "78",
+    "nisn": "20260078",
+    "nama": "Joko Purnama",
+    "id_kelas": "3"
+  },
+  {
+    "id": "79",
+    "nisn": "20260079",
+    "nama": "Zulfikar Kusuma",
+    "id_kelas": "3"
+  },
+  {
+    "id": "80",
+    "nisn": "20260080",
+    "nama": "Yoga Wulandari",
+    "id_kelas": "3"
+  },
+  {
+    "id": "81",
+    "nisn": "20260081",
+    "nama": "Bayu Kurniawan",
+    "id_kelas": "3"
+  },
+  {
+    "id": "82",
+    "nisn": "20260082",
+    "nama": "Faris Anggraeni",
+    "id_kelas": "3"
+  },
+  {
+    "id": "83",
+    "nisn": "20260083",
+    "nama": "Deni Nugraha",
+    "id_kelas": "3"
+  },
+  {
+    "id": "84",
+    "nisn": "20260084",
+    "nama": "Putra Lestari",
+    "id_kelas": "3"
+  },
+  {
+    "id": "85",
+    "nisn": "20260085",
+    "nama": "Nina Kusuma",
+    "id_kelas": "3"
+  },
+  {
+    "id": "86",
+    "nisn": "20260086",
+    "nama": "Deni Sanjaya",
+    "id_kelas": "3"
+  },
+  {
+    "id": "87",
+    "nisn": "20260087",
+    "nama": "Faris Kurniawan",
+    "id_kelas": "3"
+  },
+  {
+    "id": "88",
+    "nisn": "20260088",
+    "nama": "Zulfikar Saputra",
+    "id_kelas": "3"
+  },
+  {
+    "id": "89",
+    "nisn": "20260089",
+    "nama": "Joko Sanjaya",
+    "id_kelas": "3"
+  },
+  {
+    "id": "90",
+    "nisn": "20260090",
+    "nama": "Eka Sanjaya",
+    "id_kelas": "3"
+  },
+  {
+    "id": "91",
+    "nisn": "20260091",
+    "nama": "Citra Nugraha",
+    "id_kelas": "4"
+  },
+  {
+    "id": "92",
+    "nisn": "20260092",
+    "nama": "Yoga Purnama",
+    "id_kelas": "4"
+  },
+  {
+    "id": "93",
+    "nisn": "20260093",
+    "nama": "Gita Purnama",
+    "id_kelas": "4"
+  },
+  {
+    "id": "94",
+    "nisn": "20260094",
+    "nama": "Gita Sanjaya",
+    "id_kelas": "4"
+  },
+  {
+    "id": "95",
+    "nisn": "20260095",
+    "nama": "Yoga Sanjaya",
+    "id_kelas": "4"
+  },
+  {
+    "id": "96",
+    "nisn": "20260096",
+    "nama": "Joko Kusuma",
+    "id_kelas": "4"
+  },
+  {
+    "id": "97",
+    "nisn": "20260097",
+    "nama": "Cindy Kurniawan",
+    "id_kelas": "4"
+  },
+  {
+    "id": "98",
+    "nisn": "20260098",
+    "nama": "Dian Sanjaya",
+    "id_kelas": "4"
+  },
+  {
+    "id": "99",
+    "nisn": "20260099",
+    "nama": "Bagus Kurniawan",
+    "id_kelas": "4"
+  },
+  {
+    "id": "100",
+    "nisn": "20260100",
+    "nama": "Citra Kusuma",
+    "id_kelas": "4"
+  },
+  {
+    "id": "101",
+    "nisn": "20260101",
+    "nama": "Nina Sari",
+    "id_kelas": "4"
+  },
+  {
+    "id": "102",
+    "nisn": "20260102",
+    "nama": "Oscar Sari",
+    "id_kelas": "4"
+  },
+  {
+    "id": "103",
+    "nisn": "20260103",
+    "nama": "Lutfi Pratama",
+    "id_kelas": "4"
+  },
+  {
+    "id": "104",
+    "nisn": "20260104",
+    "nama": "Gita Setiawan",
+    "id_kelas": "4"
+  },
+  {
+    "id": "105",
+    "nisn": "20260105",
+    "nama": "Faris Saputra",
+    "id_kelas": "4"
+  },
+  {
+    "id": "106",
+    "nisn": "20260106",
+    "nama": "Faris Purnama",
+    "id_kelas": "4"
+  },
+  {
+    "id": "107",
+    "nisn": "20260107",
+    "nama": "Nina Lestari",
+    "id_kelas": "4"
+  },
+  {
+    "id": "108",
+    "nisn": "20260108",
+    "nama": "Dian Sanjaya",
+    "id_kelas": "4"
+  },
+  {
+    "id": "109",
+    "nisn": "20260109",
+    "nama": "Maya Wulandari",
+    "id_kelas": "4"
+  },
+  {
+    "id": "110",
+    "nisn": "20260110",
+    "nama": "Bagus Pratama",
+    "id_kelas": "4"
+  },
+  {
+    "id": "111",
+    "nisn": "20260111",
+    "nama": "Yoga Sari",
+    "id_kelas": "4"
+  },
+  {
+    "id": "112",
+    "nisn": "20260112",
+    "nama": "Indra Nugraha",
+    "id_kelas": "4"
+  },
+  {
+    "id": "113",
+    "nisn": "20260113",
+    "nama": "Deni Anggraeni",
+    "id_kelas": "4"
+  },
+  {
+    "id": "114",
+    "nisn": "20260114",
+    "nama": "Bagus Wulandari",
+    "id_kelas": "4"
+  },
+  {
+    "id": "115",
+    "nisn": "20260115",
+    "nama": "Vina Hidayat",
+    "id_kelas": "4"
+  },
+  {
+    "id": "116",
+    "nisn": "20260116",
+    "nama": "Indra Nugraha",
+    "id_kelas": "4"
+  },
+  {
+    "id": "117",
+    "nisn": "20260117",
+    "nama": "Kartika Kurniawan",
+    "id_kelas": "4"
+  },
+  {
+    "id": "118",
+    "nisn": "20260118",
+    "nama": "Aditya Kurniawan",
+    "id_kelas": "4"
+  },
+  {
+    "id": "119",
+    "nisn": "20260119",
+    "nama": "Cindy Anggraeni",
+    "id_kelas": "4"
+  },
+  {
+    "id": "120",
+    "nisn": "20260120",
+    "nama": "Putra Nugraha",
+    "id_kelas": "4"
+  },
+  {
+    "id": "121",
+    "nisn": "20260121",
+    "nama": "Lutfi Lestari",
+    "id_kelas": "5"
+  },
+  {
+    "id": "122",
+    "nisn": "20260122",
+    "nama": "Sandi Kusuma",
+    "id_kelas": "5"
+  },
+  {
+    "id": "123",
+    "nisn": "20260123",
+    "nama": "Elisa Sari",
+    "id_kelas": "5"
+  },
+  {
+    "id": "124",
+    "nisn": "20260124",
+    "nama": "Faris Lestari",
+    "id_kelas": "5"
+  },
+  {
+    "id": "125",
+    "nisn": "20260125",
+    "nama": "Bayu Purnama",
+    "id_kelas": "5"
+  },
+  {
+    "id": "126",
+    "nisn": "20260126",
+    "nama": "Bayu Setiawan",
+    "id_kelas": "5"
+  },
+  {
+    "id": "127",
+    "nisn": "20260127",
+    "nama": "Indra Wulandari",
+    "id_kelas": "5"
+  },
+  {
+    "id": "128",
+    "nisn": "20260128",
+    "nama": "Indra Sanjaya",
+    "id_kelas": "5"
+  },
+  {
+    "id": "129",
+    "nisn": "20260129",
+    "nama": "Zulfikar Sari",
+    "id_kelas": "5"
+  },
+  {
+    "id": "130",
+    "nisn": "20260130",
+    "nama": "Sandi Setiawan",
+    "id_kelas": "5"
+  },
+  {
+    "id": "131",
+    "nisn": "20260131",
+    "nama": "Vina Setiawan",
+    "id_kelas": "5"
+  },
+  {
+    "id": "132",
+    "nisn": "20260132",
+    "nama": "Hadi Saputra",
+    "id_kelas": "5"
+  },
+  {
+    "id": "133",
+    "nisn": "20260133",
+    "nama": "Lutfi Setiawan",
+    "id_kelas": "5"
+  },
+  {
+    "id": "134",
+    "nisn": "20260134",
+    "nama": "Hadi Setiawan",
+    "id_kelas": "5"
+  },
+  {
+    "id": "135",
+    "nisn": "20260135",
+    "nama": "Fajar Mahendra",
+    "id_kelas": "5"
+  },
+  {
+    "id": "136",
+    "nisn": "20260136",
+    "nama": "Hadi Nugraha",
+    "id_kelas": "5"
+  },
+  {
+    "id": "137",
+    "nisn": "20260137",
+    "nama": "Rizky Sari",
+    "id_kelas": "5"
+  },
+  {
+    "id": "138",
+    "nisn": "20260138",
+    "nama": "Tantri Lestari",
+    "id_kelas": "5"
+  },
+  {
+    "id": "139",
+    "nisn": "20260139",
+    "nama": "Umar Wijaya",
+    "id_kelas": "5"
+  },
+  {
+    "id": "140",
+    "nisn": "20260140",
+    "nama": "Almira Nugraha",
+    "id_kelas": "5"
+  },
+  {
+    "id": "141",
+    "nisn": "20260141",
+    "nama": "Sandi Wijaya",
+    "id_kelas": "5"
+  },
+  {
+    "id": "142",
+    "nisn": "20260142",
+    "nama": "Wahyu Nugraha",
+    "id_kelas": "5"
+  },
+  {
+    "id": "143",
+    "nisn": "20260143",
+    "nama": "Cindy Wulandari",
+    "id_kelas": "5"
+  },
+  {
+    "id": "144",
+    "nisn": "20260144",
+    "nama": "Faris Pratama",
+    "id_kelas": "5"
+  },
+  {
+    "id": "145",
+    "nisn": "20260145",
+    "nama": "Maya Hidayat",
+    "id_kelas": "5"
+  },
+  {
+    "id": "146",
+    "nisn": "20260146",
+    "nama": "Citra Sari",
+    "id_kelas": "5"
+  },
+  {
+    "id": "147",
+    "nisn": "20260147",
+    "nama": "Vina Anggraeni",
+    "id_kelas": "5"
+  },
+  {
+    "id": "148",
+    "nisn": "20260148",
+    "nama": "Nina Sanjaya",
+    "id_kelas": "5"
+  },
+  {
+    "id": "149",
+    "nisn": "20260149",
+    "nama": "Citra Anggraeni",
+    "id_kelas": "5"
+  },
+  {
+    "id": "150",
+    "nisn": "20260150",
+    "nama": "Deni Wijaya",
+    "id_kelas": "5"
+  },
+  {
+    "id": "151",
+    "nisn": "20260151",
+    "nama": "Aditya Saputra",
+    "id_kelas": "6"
+  },
+  {
+    "id": "152",
+    "nisn": "20260152",
+    "nama": "Gita Sanjaya",
+    "id_kelas": "6"
+  },
+  {
+    "id": "153",
+    "nisn": "20260153",
+    "nama": "Eka Setiawan",
+    "id_kelas": "6"
+  },
+  {
+    "id": "154",
+    "nisn": "20260154",
+    "nama": "Yoga Saputra",
+    "id_kelas": "6"
+  },
+  {
+    "id": "155",
+    "nisn": "20260155",
+    "nama": "Eka Kusuma",
+    "id_kelas": "6"
+  },
+  {
+    "id": "156",
+    "nisn": "20260156",
+    "nama": "Indra Kusuma",
+    "id_kelas": "6"
+  },
+  {
+    "id": "157",
+    "nisn": "20260157",
+    "nama": "Faris Mahendra",
+    "id_kelas": "6"
+  },
+  {
+    "id": "158",
+    "nisn": "20260158",
+    "nama": "Bagus Pratama",
+    "id_kelas": "6"
+  },
+  {
+    "id": "159",
+    "nisn": "20260159",
+    "nama": "Faris Wulandari",
+    "id_kelas": "6"
+  },
+  {
+    "id": "160",
+    "nisn": "20260160",
+    "nama": "Fajar Pratama",
+    "id_kelas": "6"
+  },
+  {
+    "id": "161",
+    "nisn": "20260161",
+    "nama": "Bagus Sanjaya",
+    "id_kelas": "6"
+  },
+  {
+    "id": "162",
+    "nisn": "20260162",
+    "nama": "Dian Saputra",
+    "id_kelas": "6"
+  },
+  {
+    "id": "163",
+    "nisn": "20260163",
+    "nama": "Wahyu Sanjaya",
+    "id_kelas": "6"
+  },
+  {
+    "id": "164",
+    "nisn": "20260164",
+    "nama": "Rizky Sari",
+    "id_kelas": "6"
+  },
+  {
+    "id": "165",
+    "nisn": "20260165",
+    "nama": "Hadi Pratama",
+    "id_kelas": "6"
+  },
+  {
+    "id": "166",
+    "nisn": "20260166",
+    "nama": "Gita Kusuma",
+    "id_kelas": "6"
+  },
+  {
+    "id": "167",
+    "nisn": "20260167",
+    "nama": "Vina Lestari",
+    "id_kelas": "6"
+  },
+  {
+    "id": "168",
+    "nisn": "20260168",
+    "nama": "Cindy Anggraeni",
+    "id_kelas": "6"
+  },
+  {
+    "id": "169",
+    "nisn": "20260169",
+    "nama": "Bagus Nugraha",
+    "id_kelas": "6"
+  },
+  {
+    "id": "170",
+    "nisn": "20260170",
+    "nama": "Oscar Nugraha",
+    "id_kelas": "6"
+  },
+  {
+    "id": "171",
+    "nisn": "20260171",
+    "nama": "Umar Purnama",
+    "id_kelas": "6"
+  },
+  {
+    "id": "172",
+    "nisn": "20260172",
+    "nama": "Putra Pratama",
+    "id_kelas": "6"
+  },
+  {
+    "id": "173",
+    "nisn": "20260173",
+    "nama": "Fajar Lestari",
+    "id_kelas": "6"
+  },
+  {
+    "id": "174",
+    "nisn": "20260174",
+    "nama": "Fajar Pratama",
+    "id_kelas": "6"
+  },
+  {
+    "id": "175",
+    "nisn": "20260175",
+    "nama": "Lutfi Wijaya",
+    "id_kelas": "6"
+  },
+  {
+    "id": "176",
+    "nisn": "20260176",
+    "nama": "Yoga Pratama",
+    "id_kelas": "6"
+  },
+  {
+    "id": "177",
+    "nisn": "20260177",
+    "nama": "Nina Sari",
+    "id_kelas": "6"
+  },
+  {
+    "id": "178",
+    "nisn": "20260178",
+    "nama": "Faris Anggraeni",
+    "id_kelas": "6"
+  },
+  {
+    "id": "179",
+    "nisn": "20260179",
+    "nama": "Deni Wulandari",
+    "id_kelas": "6"
+  },
+  {
+    "id": "180",
+    "nisn": "20260180",
+    "nama": "Rizky Sanjaya",
+    "id_kelas": "6"
+  },
+  {
+    "id": "181",
+    "nisn": "20260181",
+    "nama": "Vina Mahendra",
+    "id_kelas": "7"
+  },
+  {
+    "id": "182",
+    "nisn": "20260182",
+    "nama": "Wahyu Saputra",
+    "id_kelas": "7"
+  },
+  {
+    "id": "183",
+    "nisn": "20260183",
+    "nama": "Indra Kurniawan",
+    "id_kelas": "7"
+  },
+  {
+    "id": "184",
+    "nisn": "20260184",
+    "nama": "Lutfi Anggraeni",
+    "id_kelas": "7"
+  },
+  {
+    "id": "185",
+    "nisn": "20260185",
+    "nama": "Tantri Pratama",
+    "id_kelas": "7"
+  },
+  {
+    "id": "186",
+    "nisn": "20260186",
+    "nama": "Zulfikar Saputra",
+    "id_kelas": "7"
+  },
+  {
+    "id": "187",
+    "nisn": "20260187",
+    "nama": "Nina Wulandari",
+    "id_kelas": "7"
+  },
+  {
+    "id": "188",
+    "nisn": "20260188",
+    "nama": "Almira Mahendra",
+    "id_kelas": "7"
+  },
+  {
+    "id": "189",
+    "nisn": "20260189",
+    "nama": "Vina Anggraeni",
+    "id_kelas": "7"
+  },
+  {
+    "id": "190",
+    "nisn": "20260190",
+    "nama": "Deni Wulandari",
+    "id_kelas": "7"
+  },
+  {
+    "id": "191",
+    "nisn": "20260191",
+    "nama": "Vina Lestari",
+    "id_kelas": "7"
+  },
+  {
+    "id": "192",
+    "nisn": "20260192",
+    "nama": "Eka Kurniawan",
+    "id_kelas": "7"
+  },
+  {
+    "id": "193",
+    "nisn": "20260193",
+    "nama": "Zulfikar Hidayat",
+    "id_kelas": "7"
+  },
+  {
+    "id": "194",
+    "nisn": "20260194",
+    "nama": "Yoga Wulandari",
+    "id_kelas": "7"
+  },
+  {
+    "id": "195",
+    "nisn": "20260195",
+    "nama": "Fajar Wulandari",
+    "id_kelas": "7"
+  },
+  {
+    "id": "196",
+    "nisn": "20260196",
+    "nama": "Lutfi Hidayat",
+    "id_kelas": "7"
+  },
+  {
+    "id": "197",
+    "nisn": "20260197",
+    "nama": "Putra Pratama",
+    "id_kelas": "7"
+  },
+  {
+    "id": "198",
+    "nisn": "20260198",
+    "nama": "Citra Sari",
+    "id_kelas": "7"
+  },
+  {
+    "id": "199",
+    "nisn": "20260199",
+    "nama": "Nina Wulandari",
+    "id_kelas": "7"
+  },
+  {
+    "id": "200",
+    "nisn": "20260200",
+    "nama": "Sandi Hidayat",
+    "id_kelas": "7"
+  },
+  {
+    "id": "201",
+    "nisn": "20260201",
+    "nama": "Aditya Mahendra",
+    "id_kelas": "7"
+  },
+  {
+    "id": "202",
+    "nisn": "20260202",
+    "nama": "Faris Wulandari",
+    "id_kelas": "7"
+  },
+  {
+    "id": "203",
+    "nisn": "20260203",
+    "nama": "Maya Purnama",
+    "id_kelas": "7"
+  },
+  {
+    "id": "204",
+    "nisn": "20260204",
+    "nama": "Bayu Setiawan",
+    "id_kelas": "7"
+  },
+  {
+    "id": "205",
+    "nisn": "20260205",
+    "nama": "Hadi Kurniawan",
+    "id_kelas": "7"
+  },
+  {
+    "id": "206",
+    "nisn": "20260206",
+    "nama": "Hadi Nugraha",
+    "id_kelas": "7"
+  },
+  {
+    "id": "207",
+    "nisn": "20260207",
+    "nama": "Rizky Wijaya",
+    "id_kelas": "7"
+  },
+  {
+    "id": "208",
+    "nisn": "20260208",
+    "nama": "Umar Kusuma",
+    "id_kelas": "7"
+  },
+  {
+    "id": "209",
+    "nisn": "20260209",
+    "nama": "Tantri Sanjaya",
+    "id_kelas": "7"
+  },
+  {
+    "id": "210",
+    "nisn": "20260210",
+    "nama": "Oscar Hidayat",
+    "id_kelas": "7"
+  },
+  {
+    "id": "211",
+    "nisn": "20260211",
+    "nama": "Kartika Kusuma",
+    "id_kelas": "8"
+  },
+  {
+    "id": "212",
+    "nisn": "20260212",
+    "nama": "Nina Sanjaya",
+    "id_kelas": "8"
+  },
+  {
+    "id": "213",
+    "nisn": "20260213",
+    "nama": "Yoga Mahendra",
+    "id_kelas": "8"
+  },
+  {
+    "id": "214",
+    "nisn": "20260214",
+    "nama": "Nina Saputra",
+    "id_kelas": "8"
+  },
+  {
+    "id": "215",
+    "nisn": "20260215",
+    "nama": "Gita Sari",
+    "id_kelas": "8"
+  },
+  {
+    "id": "216",
+    "nisn": "20260216",
+    "nama": "Vina Wulandari",
+    "id_kelas": "8"
+  },
+  {
+    "id": "217",
+    "nisn": "20260217",
+    "nama": "Joko Mahendra",
+    "id_kelas": "8"
+  },
+  {
+    "id": "218",
+    "nisn": "20260218",
+    "nama": "Hadi Nugraha",
+    "id_kelas": "8"
+  },
+  {
+    "id": "219",
+    "nisn": "20260219",
+    "nama": "Gita Setiawan",
+    "id_kelas": "8"
+  },
+  {
+    "id": "220",
+    "nisn": "20260220",
+    "nama": "Hadi Wijaya",
+    "id_kelas": "8"
+  },
+  {
+    "id": "221",
+    "nisn": "20260221",
+    "nama": "Gita Hidayat",
+    "id_kelas": "8"
+  },
+  {
+    "id": "222",
+    "nisn": "20260222",
+    "nama": "Indra Sari",
+    "id_kelas": "8"
+  },
+  {
+    "id": "223",
+    "nisn": "20260223",
+    "nama": "Rizky Lestari",
+    "id_kelas": "8"
+  },
+  {
+    "id": "224",
+    "nisn": "20260224",
+    "nama": "Indra Anggraeni",
+    "id_kelas": "8"
+  },
+  {
+    "id": "225",
+    "nisn": "20260225",
+    "nama": "Deni Saputra",
+    "id_kelas": "8"
+  },
+  {
+    "id": "226",
+    "nisn": "20260226",
+    "nama": "Eka Sanjaya",
+    "id_kelas": "8"
+  },
+  {
+    "id": "227",
+    "nisn": "20260227",
+    "nama": "Zulfikar Anggraeni",
+    "id_kelas": "8"
+  },
+  {
+    "id": "228",
+    "nisn": "20260228",
+    "nama": "Joko Saputra",
+    "id_kelas": "8"
+  },
+  {
+    "id": "229",
+    "nisn": "20260229",
+    "nama": "Bayu Anggraeni",
+    "id_kelas": "8"
+  },
+  {
+    "id": "230",
+    "nisn": "20260230",
+    "nama": "Tantri Sari",
+    "id_kelas": "8"
+  },
+  {
+    "id": "231",
+    "nisn": "20260231",
+    "nama": "Wahyu Sanjaya",
+    "id_kelas": "8"
+  },
+  {
+    "id": "232",
+    "nisn": "20260232",
+    "nama": "Faris Saputra",
+    "id_kelas": "8"
+  },
+  {
+    "id": "233",
+    "nisn": "20260233",
+    "nama": "Maya Anggraeni",
+    "id_kelas": "8"
+  },
+  {
+    "id": "234",
+    "nisn": "20260234",
+    "nama": "Tantri Kurniawan",
+    "id_kelas": "8"
+  },
+  {
+    "id": "235",
+    "nisn": "20260235",
+    "nama": "Putra Wulandari",
+    "id_kelas": "8"
+  },
+  {
+    "id": "236",
+    "nisn": "20260236",
+    "nama": "Lutfi Lestari",
+    "id_kelas": "8"
+  },
+  {
+    "id": "237",
+    "nisn": "20260237",
+    "nama": "Indra Mahendra",
+    "id_kelas": "8"
+  },
+  {
+    "id": "238",
+    "nisn": "20260238",
+    "nama": "Putra Setiawan",
+    "id_kelas": "8"
+  },
+  {
+    "id": "239",
+    "nisn": "20260239",
+    "nama": "Fajar Mahendra",
+    "id_kelas": "8"
+  },
+  {
+    "id": "240",
+    "nisn": "20260240",
+    "nama": "Rizky Kurniawan",
+    "id_kelas": "8"
+  },
+  {
+    "id": "241",
+    "nisn": "20260241",
+    "nama": "Bayu Mahendra",
+    "id_kelas": "9"
+  },
+  {
+    "id": "242",
+    "nisn": "20260242",
+    "nama": "Sandi Kusuma",
+    "id_kelas": "9"
+  },
+  {
+    "id": "243",
+    "nisn": "20260243",
+    "nama": "Bagus Lestari",
+    "id_kelas": "9"
+  },
+  {
+    "id": "244",
+    "nisn": "20260244",
+    "nama": "Kartika Setiawan",
+    "id_kelas": "9"
+  },
+  {
+    "id": "245",
+    "nisn": "20260245",
+    "nama": "Bagus Sari",
+    "id_kelas": "9"
+  },
+  {
+    "id": "246",
+    "nisn": "20260246",
+    "nama": "Wahyu Saputra",
+    "id_kelas": "9"
+  },
+  {
+    "id": "247",
+    "nisn": "20260247",
+    "nama": "Wahyu Wulandari",
+    "id_kelas": "9"
+  },
+  {
+    "id": "248",
+    "nisn": "20260248",
+    "nama": "Putra Hidayat",
+    "id_kelas": "9"
+  },
+  {
+    "id": "249",
+    "nisn": "20260249",
+    "nama": "Aditya Pratama",
+    "id_kelas": "9"
+  },
+  {
+    "id": "250",
+    "nisn": "20260250",
+    "nama": "Elisa Wijaya",
+    "id_kelas": "9"
+  },
+  {
+    "id": "251",
+    "nisn": "20260251",
+    "nama": "Almira Lestari",
+    "id_kelas": "9"
+  },
+  {
+    "id": "252",
+    "nisn": "20260252",
+    "nama": "Yoga Purnama",
+    "id_kelas": "9"
+  },
+  {
+    "id": "253",
+    "nisn": "20260253",
+    "nama": "Rizky Sanjaya",
+    "id_kelas": "9"
+  },
+  {
+    "id": "254",
+    "nisn": "20260254",
+    "nama": "Putra Setiawan",
+    "id_kelas": "9"
+  },
+  {
+    "id": "255",
+    "nisn": "20260255",
+    "nama": "Yoga Sanjaya",
+    "id_kelas": "9"
+  },
+  {
+    "id": "256",
+    "nisn": "20260256",
+    "nama": "Cindy Sari",
+    "id_kelas": "9"
+  },
+  {
+    "id": "257",
+    "nisn": "20260257",
+    "nama": "Gita Saputra",
+    "id_kelas": "9"
+  },
+  {
+    "id": "258",
+    "nisn": "20260258",
+    "nama": "Lutfi Pratama",
+    "id_kelas": "9"
+  },
+  {
+    "id": "259",
+    "nisn": "20260259",
+    "nama": "Indra Wijaya",
+    "id_kelas": "9"
+  },
+  {
+    "id": "260",
+    "nisn": "20260260",
+    "nama": "Umar Hidayat",
+    "id_kelas": "9"
+  },
+  {
+    "id": "261",
+    "nisn": "20260261",
+    "nama": "Fajar Hidayat",
+    "id_kelas": "9"
+  },
+  {
+    "id": "262",
+    "nisn": "20260262",
+    "nama": "Fajar Saputra",
+    "id_kelas": "9"
+  },
+  {
+    "id": "263",
+    "nisn": "20260263",
+    "nama": "Kartika Purnama",
+    "id_kelas": "9"
+  },
+  {
+    "id": "264",
+    "nisn": "20260264",
+    "nama": "Oscar Kusuma",
+    "id_kelas": "9"
+  },
+  {
+    "id": "265",
+    "nisn": "20260265",
+    "nama": "Elisa Kusuma",
+    "id_kelas": "9"
+  },
+  {
+    "id": "266",
+    "nisn": "20260266",
+    "nama": "Almira Mahendra",
+    "id_kelas": "9"
+  },
+  {
+    "id": "267",
+    "nisn": "20260267",
+    "nama": "Indra Purnama",
+    "id_kelas": "9"
+  },
+  {
+    "id": "268",
+    "nisn": "20260268",
+    "nama": "Tantri Nugraha",
+    "id_kelas": "9"
+  },
+  {
+    "id": "269",
+    "nisn": "20260269",
+    "nama": "Kartika Wijaya",
+    "id_kelas": "9"
+  },
+  {
+    "id": "270",
+    "nisn": "20260270",
+    "nama": "Deni Hidayat",
+    "id_kelas": "9"
+  }
+]
